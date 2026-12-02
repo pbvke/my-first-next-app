@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+  color: #20242c;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+.siteHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px max(24px, calc((100vw - 900px) / 2));
+  background: #fff;
+  border-bottom: 1px solid #e4e6eb;
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #525a67;
+  text-decoration: none;
+}
+
+nav a:hover,
+.postLink:hover {
+  color: #315fce;
+}
+
+.page {
+  width: min(100% - 32px, 760px);
+  min-height: calc(100vh - 150px);
+  margin: 48px auto;
+}
+
+.eyebrow {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.postList {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.postCard {
+  padding: 22px 24px;
+  background: #fff;
+  border: 1px solid #e4e6eb;
+  border-radius: 12px;
+}
+
+.postCard h2 {
+  margin: 0 0 8px;
+}
+
+.postCard p {
+  margin: 0;
+  color: #64748b;
+}
+
+.postLink {
+  text-decoration: none;
+}
+
+.counterButton {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #315fce;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.counterButton:hover {
+  background: #254da9;
+}
+
+.siteFooter {
+  padding: 22px;
+  color: #64748b;
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .siteHeader {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  nav {
+    gap: 14px;
+  }
+}
